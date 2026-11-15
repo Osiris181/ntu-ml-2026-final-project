@@ -7,6 +7,7 @@ dependencies = [
     "numpy",
     "optuna>=4,<6",
     "pandas",
+    "scikit-learn>=1.5,<2",
     "xgboost>=3,<4",
 ]
 
