@@ -15,6 +15,15 @@ dependencies = [
 e12 = [
     "torch>=2.6,<3",
 ]
+# members/jianxuan research code (Stage 9–12, shadow ledger, vote ensembles): `uv sync --extra jianxuan`
+jianxuan = [
+    "lightgbm>=4.6,<5",
+    "catboost>=1.2,<2",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "requests>=2.31",
+    "yfinance>=0.2.50",
+]
 
 [tool.uv]
 package = false

@@ -71,6 +71,9 @@ def predict(artifact_dir: Path, template: Path, output: Path, data_dir: Path, up
     model, manifest = load_artifact(artifact_dir)
     target_ids, _ = load_metadata(data_dir)
     ids, dates = load_submission_template(template, target_ids)
+    if min(pd.to_datetime(dates)) <= pd.Timestamp(manifest["train_end"]):
+        raise ValueError(f"範本日期 {min(dates)} 不晚於此模型的訓練結束日 {manifest['train_end']}："
+                         "模型看過這些日期的答案，不能用來預測（例如延長訓練的模型不可產生 Phase 1 檔案）。")
     rows = template_rows(prediction_features(data_dir, update_dir, template), ids, dates)
 
     scores = model.scores(rows)
