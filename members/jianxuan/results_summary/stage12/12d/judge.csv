@@ -1,0 +1,2 @@
+block,status,codes,all_years_non_positive,screen_pass,E1,E2,E3,E4,E5,E6,E7,g1_purged_D_and_bonf_lower_pos,g2_original_D_pos,g3_selection_diff_and_lo95_pos,g4_no_elimination,g5_screen_or_bonf
+12d,eliminated,E5;E6,False,True,False,False,False,False,True,True,False,False,True,False,False,True

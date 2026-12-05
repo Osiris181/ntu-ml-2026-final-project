@@ -1,0 +1,3 @@
+month,url,sha256,retrieved_utc,rows,last_session
+202611,https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261101&response=json,0b22f63a25a7caf81f666145058763f83170927f7ede6a3352958903f7fdd2df,2026-12-01T10:21:01.832734+00:00,21,2026-11-30
+202612,https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261201&response=json,a7ecf3900b21472a74b7e8d4c75b98359f793a39ab739dcb663947c73bc04b0f,2026-12-01T10:21:02.062530+00:00,1,2026-12-01

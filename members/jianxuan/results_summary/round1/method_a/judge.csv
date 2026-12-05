@@ -1,0 +1,4 @@
+candidate,status,elim_rule_1,elim_rule_2,elim_rule_3,elim_rule_4,elim_rule_5,g1_purged_D_pos_and_bonf_lower_pos,g2_original_D_pos,g3_selection_diff_pos,g4_no_elimination_rule
+rf,diagnostic_only,True,False,True,True,True,False,False,False,False
+A_ridge,eliminated,False,True,True,False,False,False,True,False,False
+A_noop,diagnostic_only,True,False,True,True,True,False,False,False,False
