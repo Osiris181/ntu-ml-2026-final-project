@@ -1,0 +1,98 @@
+{
+  "point_in_time": false,
+  "device": "cpu",
+  "model": {
+    "checkpoint": "bardsai/finance-sentiment-zh-base",
+    "revision": "33595d152578da080c6e5c94b60eba15a769107f",
+    "batch": 8,
+    "max_length": 128,
+    "dtype": "float32",
+    "normalization": "NFC+strip",
+    "text": "title only"
+  },
+  "hashes": {
+    "config.json": "0f88be850df39ddc3c5a34b3ee166d65d1bbe7ffff36c42d23d07b90805f2502",
+    "model.safetensors": "a4229edc6cd654ef52f41340466ce3dbdfea92b47df1ea22e0e299d2546f9abb",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "41e01adb99802158c5d02c28537198e8f631af1c7f2828b439c6ae810ade35b8",
+    "tokenizer_config.json": "a4b08fb5ad902e90782fd47df204b6c21811944c52d65914237ab00f7d945c2b",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+    "README.md": "1d64dbddcffbdce073da55ac7d21c482be48182e99dc548f5cfc609e0db066e9"
+  },
+  "versions": {
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "torch": "2.15.0"
+  },
+  "label_map": {
+    "0": "positive",
+    "1": "neutral",
+    "2": "negative"
+  },
+  "signature": "474ef6bdeae75008ecb5d0b63f4f47f44b9b988a15b0f88f2d08d5736da677de",
+  "init_seconds": 12.514127700000245,
+  "two_batches_seconds": 0.6444601000039256,
+  "samples": [
+    {
+      "expectation": "positive",
+      "title": "本公司第一季獲利創新高，每股盈餘較去年同期成長三成。",
+      "probabilities": {
+        "positive": 0.9999785423278809,
+        "neutral": 1.0091586773341987e-05,
+        "negative": 1.1294789146631956e-05
+      },
+      "truncated": false
+    },
+    {
+      "expectation": "negative",
+      "title": "本公司主要客戶取消大額訂單，預估全年營收將明顯下滑。",
+      "probabilities": {
+        "positive": 3.198687045369297e-05,
+        "neutral": 4.0093291318044066e-05,
+        "negative": 0.9999278783798218
+      },
+      "truncated": false
+    },
+    {
+      "expectation": "neutral",
+      "title": "公告本公司董事會通過召開股東常會之日期及地點。",
+      "probabilities": {
+        "positive": 8.70351868798025e-06,
+        "neutral": 0.9999817609786987,
+        "negative": 9.488837349636015e-06
+      },
+      "truncated": false
+    },
+    {
+      "expectation": "neutral/negation",
+      "title": "本公司澄清媒體報導，並未收到主管機關的重大裁罰。",
+      "probabilities": {
+        "positive": 0.0005930780898779631,
+        "neutral": 0.011074833571910858,
+        "negative": 0.9883320927619934
+      },
+      "truncated": false
+    },
+    {
+      "expectation": "negative/negation",
+      "title": "本公司未能按期支付到期公司債本息。",
+      "probabilities": {
+        "positive": 9.019338904181495e-06,
+        "neutral": 0.9999817609786987,
+        "negative": 9.204687557939906e-06
+      },
+      "truncated": false
+    },
+    {
+      "expectation": "neutral/routine",
+      "title": "公告本公司一一五年十月合併營業收入。",
+      "probabilities": {
+        "positive": 9.816683814278804e-06,
+        "neutral": 0.9999802112579346,
+        "negative": 1.0040676897915546e-05
+      },
+      "truncated": false
+    }
+  ]
+}

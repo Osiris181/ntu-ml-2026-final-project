@@ -1,0 +1,12 @@
+{
+  "cutoff": "2026-10-31",
+  "last_training_session": "2026-10-30",
+  "rows": 165646,
+  "stocks": 100,
+  "days_per_year": 365.25,
+  "half_lives_years": {"W4-1": 2.0, "W4-2": 1.0},
+  "primary": "W4-1-B",
+  "secondary": "W4-2-B",
+  "ridge": {"alpha": 1.0, "fit_intercept": true, "solver": "auto"},
+  "historical_bootstrap": {"block_dates": 5, "draws": 10000, "seed": 42}
+}

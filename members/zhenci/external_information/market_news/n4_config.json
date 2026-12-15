@@ -1,0 +1,20 @@
+{
+  "learner": {"alpha": 1.0, "fit_intercept": true, "solver": "auto"},
+  "training_cutoff": "2025-12-31",
+  "maximum_observation_age_calendar_days": 5,
+  "calendar": "Verified historical stock and regular TX dates through 2025; supplied complete 100-stock panel dates thereafter",
+  "series": "^TWII",
+  "features": {
+    "taiex_cumulative_return_5": "L[s] / L[s-5] - 1",
+    "taiex_cumulative_return_20": "L[s] / L[s-20] - 1",
+    "taiex_return_std_20": "Population standard deviation of the 20 simple daily close-to-close returns ending at s",
+    "taiex_drawdown_20": "L[s] / max(L[s-19], ..., L[s]) - 1"
+  },
+  "anchor": "s is the most recent completed expected Taiwan session strictly before prediction. Require the anchor level and its age at most five calendar days. Each formula requires every expected index level in its own window.",
+  "level_policy": "Strictly positive finite index levels; dates outside the Taiwan session calendar cannot fill gaps; no forward fill or silent window shortening.",
+  "omissions": {
+    "vix_level": "The original eligible VIX level is already encoded in F0 as vix_normalized = ^VIX / 100.",
+    "vix_change_5": "The supplied wide daily CSV has no per-series observation/session provenance, includes repeated levels and omits dates on parts of the Taiwan calendar. An independent continuous US VIX session series and date convention are unavailable in the supplied inputs."
+  },
+  "screen": "N4-B may merit prospective shadow only with positive equal-year delta, at least two positive yearly deltas and worst four-month score at least that of L3-B. Both A/B are reported; B is fixed for replays. No automatic model switch."
+}

@@ -1,0 +1,10 @@
+/data/
+/manifests/
+/logs/
+/outputs/M1_PROSPECTIVE_CAPTURE_LOG.csv
+/outputs/M1_ARCHIVE_LIVE_RECONCILIATION.csv
+/outputs/M1_DATED_ARCHIVE_CHECK.csv
+/outputs/M1_ARCHIVE_SCHEMAS.csv
+/outputs/M1_ARCHIVE_ROW_ISSUES.csv
+/outputs/M1_FEATURE_FORMULA_SAMPLE.csv
+__pycache__/

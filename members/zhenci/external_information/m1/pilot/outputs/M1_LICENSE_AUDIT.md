@@ -1,0 +1,13 @@
+# M1 data source terms
+
+The course brief permits public features that classmates and graders can reasonably reproduce. It restricts private or paid features unless shared with the whole class. The pilot uses public TAIFEX session summaries and contract settlement dates. [Course brief, p. 1](../../../../../../final_project.pdf)
+
+| Route used | Evidence | Assessment |
+| --- | --- | --- |
+| TAIFEX session summary form, dated CSV and annual ZIP | Both worked without credentials. The government catalog identifies TAIFEX daily futures quotes and offers a CSV resource under the Open Government Data License v1.0. | Public acquisition established. Confirm that the catalog license covers the particular form results and annual archive snapshots before distributing them. [TAIFEX download](https://www.taifex.com.tw/cht/3/dlFutDailyMarketView) · [Dataset catalog](https://data.gov.tw/dataset/11319) |
+| TAIFEX OpenAPI `DailyMarketReportFut` | Swagger documents the public route, and the government catalog identifies the exchange's OpenAPI documentation. | The API is publicly accessible. Confirm that historical and ongoing timestamped captures of the exact path may be retained and redistributed as proposed. [OpenAPI](https://openapi.taifex.com.tw/) · [Specification](https://openapi.taifex.com.tw/swagger.json) |
+| TAIFEX index futures settlements | The exchange supplies small dated CSVs. The government lists index futures final settlements under Open Government Data License v1.0. | Record the exchange, data title, version or retrieval date, and this audit's source parameters when reusing the calendar. [Exchange form](https://www.taifex.com.tw/cht/5/fSPView) · [Settlement data catalog](https://data.gov.tw/dataset/28824) |
+
+Where the stated open-data license applies, its attribution requirements cover use of the source data and derived works. TAIFEX's general market-data FAQ contains redistribution restrictions and refers users to paid history for some products. Those broader provisions and the catalog entry do not alone settle exactly which cached annual files and live snapshots can be redistributed. Individual trade or tick data are outside the pilot. [Open Government Data License](https://data.gov.tw/en/license) · [Exchange FAQ](https://www.taifex.com.tw/cht/9/tradersQAIS)
+
+The pilot retains local copies from the public routes for verification. Raw data, normalized price records, detailed capture manifests, and sample feature values are excluded by the pilot's Git ignore file. The reproducibility package consists of scripts, requests, coverage statuses, and source references. Confirm endpoint-specific terms before distributing the archived payloads or using them in a competition entry. [Draft inquiry](M1_AVAILABILITY_EVIDENCE.md)

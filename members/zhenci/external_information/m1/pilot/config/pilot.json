@@ -1,0 +1,31 @@
+{
+  "version": "M1.0.1",
+  "timezone": "Asia/Taipei",
+  "cutoff": "08:30",
+  "morning_schedule": ["05:15", "06:30", "07:30", "08:25"],
+  "archive_schedule": "16:00",
+  "diagnostic_date": "2026-11-27",
+  "archive_years": [2020, 2021, 2022, 2023, 2024, 2025],
+  "dated_check_dates": ["2019-12-31", "2020-01-02", "2022-01-03", "2023-05-02", "2025-11-19", "2025-11-20", "2026-11-24", "2026-11-27"],
+  "sessions": {
+    "2026-11-30": {"prior_regular_date": "2026-11-27", "delivery_month": "202612"},
+    "2026-12-01": {"prior_regular_date": "2026-11-30", "delivery_month": "202612"},
+    "2026-12-02": {"prior_regular_date": "2026-12-01", "delivery_month": "202612"},
+    "2026-12-03": {"prior_regular_date": "2026-12-02", "delivery_month": "202612"},
+    "2026-12-04": {"prior_regular_date": "2026-12-03", "delivery_month": "202612"}
+  },
+  "pilot_calendar_source": "https://www.taifex.com.tw/file/taifex/CHINESE/4/2026Calendar.pdf",
+  "contract_specification": "https://www.taifex.com.tw/cht/2/tX?menuid1=12",
+  "draft_session_bounds": ["15:00", "05:00"],
+  "daily_form": "https://www.taifex.com.tw/cht/3/dlFutDailyMarketView",
+  "daily_endpoint": "https://www.taifex.com.tw/cht/3/futDataDown",
+  "live_endpoint": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
+  "timeout_seconds": 15,
+  "max_attempts": 2,
+  "max_execution_delay_seconds": 90,
+  "live_or_dated_max_bytes": 4194304,
+  "annual_max_bytes": 104857600,
+  "annual_total_max_bytes": 629145600,
+  "minimum_free_bytes": 1073741824,
+  "annual_uncompressed_max_bytes": 1000000000
+}

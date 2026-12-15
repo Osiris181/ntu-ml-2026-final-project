@@ -1,0 +1,18 @@
+{
+  "cutoff": "2026-10-31",
+  "last_training_date": "2026-10-30",
+  "training_rows": 165646,
+  "training_universe": 100,
+  "target_universe": 50,
+  "recency_half_life_years": 1.0,
+  "primary_c1": "C1-1-B",
+  "primary_shadow": "W4-1-B",
+  "arms": {
+    "C1-0": ["uniform", "uniform"],
+    "C1-1": ["recent", "uniform"],
+    "C1-2": ["uniform", "recent"],
+    "C1-3": ["recent", "recent"]
+  },
+  "bootstrap": {"days": 5, "draws": 10000, "seed": 42},
+  "roster_bootstrap": {"days": 3, "draws": 10000, "seed": 42}
+}

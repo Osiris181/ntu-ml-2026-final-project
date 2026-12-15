@@ -1,0 +1,6 @@
+{
+  "base_config": "config.json",
+  "half_lives_years": {"W4-3": 0.5, "W4-4": 0.25},
+  "primary_candidate": "W4-1-B",
+  "decision_rule": "B"
+}
