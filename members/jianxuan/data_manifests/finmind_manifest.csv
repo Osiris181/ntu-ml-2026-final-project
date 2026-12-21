@@ -1,0 +1,11 @@
+recorded_utc,file,sha256,rows,first_date,last_date,stocks_on_last_date,note
+2026-12-01T10:23:48.549831+00:00,daytrade.csv,300a5c0bbdb6b00c8f59e6392e4fe500e175d5b8ad191c40aaa85a5f233d0ef9,170268,2019-11-01,2026-11-30,98,consolidate: merged isolated 11/30 and 12/01 inputs; raw JSON receipts in backup/
+2026-12-01T10:23:48.549831+00:00,margin.csv,238dbe1769a98965a6d67864f46b0dee386cb1615cc1b91d5d650db836b946ea,171190,2019-11-01,2026-11-30,100,consolidate: merged isolated 11/30 and 12/01 inputs; raw JSON receipts in backup/
+2026-12-01T10:23:48.549831+00:00,sbl.csv,437a3a54e7a7c2492feed24ecbd4b0d2c63c0964f7d1cdc2f9dc99217ea57453,171345,2019-11-01,2026-11-30,100,consolidate: merged isolated 11/30 and 12/01 inputs; raw JSON receipts in backup/
+2026-12-01T10:23:50.566803+00:00,daytrade.csv,300a5c0bbdb6b00c8f59e6392e4fe500e175d5b8ad191c40aaa85a5f233d0ef9,170268,2019-11-01,2026-11-30,98,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)
+2026-12-01T10:23:50.566803+00:00,dividend.csv,5875b27276d29ed749aba2ad6dfa91b947f5ac52717a007cab840945d2cb1ab2,775,2019-11-05,2026-11-18,1,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)
+2026-12-01T10:23:50.566803+00:00,futures.csv,b808829f39b6cb06c2ce5f7d8d3e83b0cd97e04cefc132d70f0e09367e05591f,722584,2019-11-01,2026-11-19,92,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)
+2026-12-01T10:23:50.566803+00:00,margin.csv,238dbe1769a98965a6d67864f46b0dee386cb1615cc1b91d5d650db836b946ea,171190,2019-11-01,2026-11-30,100,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)
+2026-12-01T10:23:50.566803+00:00,per.csv,53e87edda489f7900d0122f2016edcaa5c486e11bf0284d28677eb02992dd477,171367,2019-11-01,2026-11-19,100,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)
+2026-12-01T10:23:50.566803+00:00,revenue.csv,6d7b1197a4d508317027ad1291da8f8814afe9dfa2533112dfd0442e41456ba0,9700,2018-11-01,2026-11-01,100,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)
+2026-12-01T10:23:50.566803+00:00,sbl.csv,437a3a54e7a7c2492feed24ecbd4b0d2c63c0964f7d1cdc2f9dc99217ea57453,171345,2019-11-01,2026-11-30,100,baseline snapshot after consolidation (futures/per/revenue/dividend unchanged)

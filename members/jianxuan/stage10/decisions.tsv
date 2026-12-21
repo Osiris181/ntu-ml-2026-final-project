@@ -1,0 +1,17 @@
+ts	phase	decision	why	evidence	result
+2026-11-23T15:42:09Z	盤點	保留舊Stage10產物	交接已有GBDT實驗	members/jianxuan/stage10/README.md	另建本次文件
+2026-11-23T15:51:09Z	盤點	區分下載副本與最終採計紀錄	11月18日下載副本早於截止	members/jianxuan/stage10/00_inventory.md	已記錄內容差異
+2026-11-23T15:51:09Z	統計	固定共同52天與兩種決策順序	舊表的集成總分包含額外場次	results/jianxuan_stage10_audit_stats/block_bootstrap.csv	已核對既有凍結回算
+2026-11-23T15:51:09Z	停止	月營收與含營收集成暫停引用	已存CV含早於可核實公告的營收版本	members/jianxuan/stage10/01_audit.md	等待使用者決定
+2026-11-23T15:51:57Z	複查	限定月營收結論	缺盤前證據與已證實分數灌水是不同主張	members/jianxuan/stage10/01_audit.md	兩位審查者核對範圍後保留停工決定
+2026-11-23T15:56:14Z	續跑	隔離月營收後繼續CV	依使用者Run延續前一輪建議	members/jianxuan/stage10/05_deploy.md	已保留其他授權點
+2026-11-24T07:57:31Z	CV	凍結四組候選與比較規則	先登記再運算	06191f570f047f917d51327a16b1d49fe1eec635c12990c48f155dde5d75175c	只執行2023至2025驗證
+2026-11-24T08:32:34Z	實驗	保留威科夫平均與市場位移	三門檻預定且不以p值選擇	results/jianxuan_stage10_cv/cv_table.csv	兩分類臂淘汰
+2026-11-24T08:32:34Z	報告	區分隊友已評與RF評估額度	E7文件已記錄同期間holdout	members/zhenci/README.md:193	RF只準備腳本
+2026-11-24T08:38:31Z	部署	維持現用retail	依實際部署聚合威科夫CV差為負且市場位移提高曝險	results/jianxuan_stage10_report/risk_metrics.csv	只寫建議
+2026-11-24T08:38:31Z	複查	通過逐鍵與時序核對	兩位獨立審查重算得分與核對holdout保護	members/jianxuan/stage10/01_audit.md	完成並保留時間證據限制
+2026-11-24T16:12:49Z	預註冊	第五個候選固定為截面排名	後續授權且原規劃尚有一個名額	372183fd8c54287e4875835eaa5a51dda737156aab60a3ef8b3aff078072b016	另作基準群組置換診斷
+2026-11-24T16:20:59Z	後續評分	淘汰截面排名目標	平均下降且僅贏7/15	results/jianxuan_stage10_followup/cv_table.csv	現用方案續用
+2026-11-24T16:38:50Z	報告診斷	固定八個既有方法與seed42的置換口徑	補齊解釋欄且不增加選模次數	3e9f5feb17549fe29c145f5acc427d6f3884a1ea3b9569dede99e84876a90539	須逐股重現原始分數和決策
+2026-11-24T16:46:29Z	報告	補入八方法群組重要性	三折原始決策全數重現	results/jianxuan_stage10_pi/comparison.csv	完成1110次置換與圖表
+2026-11-25T06:52:31Z	前五名CV複查	保留原排名及Keep	6項配對的95%區間均含零且第一第二名會隨移除年度而互換	results/jianxuan_stage10_top5_diagnostics/comparisons.csv	事前規格SHA256 c97807e46bc369396a162c7ec70857d729b8b44afa5ab2199e168a94e9dbc715

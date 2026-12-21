@@ -16,3 +16,12 @@ __pycache__/
 .pytest_cache/
 .venv/
 *.egg-info/
+.DS_Store
+
+# Local-only inputs and personal tooling (jianxuan, 2026-12-05): private API caches, course updates already
+# shipped as updated_data_*/, agent settings and course slides that should not be redistributed.
+data_finmind/
+data_new/
+CLAUDE.md
+.agents/
+Financial_Prediction_with_SDAI_Motivation.pdf

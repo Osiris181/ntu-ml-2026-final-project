@@ -1,0 +1,2 @@
+# Return only this run output root, preserving repository-relative paths.
+results/jianxuan_stage11_v1/**/*
