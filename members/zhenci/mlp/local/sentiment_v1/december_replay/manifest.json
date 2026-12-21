@@ -1,0 +1,34 @@
+{
+  "dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21"
+  ],
+  "coverage": "historical statement-time and version proxy, midnight Taipei cutoff",
+  "sentiment_signature": "474ef6bdeae75008ecb5d0b63f4f47f44b9b988a15b0f88f2d08d5736da677de",
+  "model_manifest_sha256": "9c98234ba7b8cd32d89d5ccb0789ffe4b96cf1ba46ecb960c09c665daf8ce0b2",
+  "replay_source_sha256": "5c2ef1710e6e0912cb37485e83631ceca8cd1faba437033a3ea69e10bddda72c",
+  "output_sha256": {
+    "mops_features.csv": "94336f9fbaf1bfc6ad0f902e1543bc6295676fc248b7b3a65dafb72f86307b74",
+    "query_provenance.csv": "984587270beb028d14e64fc2496058736968ff940dbadd2eae5a66567e246b80",
+    "sentiment_window_status.csv": "094b7f86ddd2b711699e29a67ec72d5519a53586f041a45475c0f511957d21af",
+    "predictions.csv": "fea5514a57d8bf4e952b8e34243ef0ebbda283571e65a22e7a788d0c88da7847",
+    "daily.csv": "7766fdc5bdc4855bc224c0f13388ac3c2790993be86dc21ca0eb4c39535c098d",
+    "summary.csv": "87af33b1b6259a4bee718a71fa7e944817916b0534d35a8b9b7c63244665ae27",
+    "extended_summary.csv": "342c11d484f140b07baf4b137edd64c03e7df54d04c87b655b4a6fb3a3656c4d",
+    "paired.csv": "045f01067a077653538e4e14812c59e8013d0a1d5a5f861d7fcdd9757a7968a8",
+    "coverage.csv": "ee5ec7eb818cf677f8a088bbfc46f2b4a423ca632912882bd0ac5b26859cb06d"
+  }
+}

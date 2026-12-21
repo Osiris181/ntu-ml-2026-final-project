@@ -1,0 +1,34 @@
+{
+  "candidate": "C2-Huber-B",
+  "reference": "C1-2-B",
+  "loss": "Huber loss with original Ridge alpha=1, unpenalized intercept, delta=1.345 * 1.4826 * MAD of training-only Ridge residuals",
+  "stock_relative_and_decision": "Reused archived C1-2-B predictions and original decision threshold",
+  "historical_scope": "Matched October-refit November-December windows 2023-2025; E3 and L3 prior-year-end fits",
+  "phase2_scope": "Retrospective November 16-December 21, 2026, 26 sessions",
+  "source_c1_models": "53581b2b988e40c5f3ddd5f7bc7febbbb0873020f83cb587a3f11fe7deae87c1",
+  "source_c1_predictions": "205165e7a3e342278fc1515bf708dc454dcc8f4c5578bca415423b1eddb07b71",
+  "e3_source_predictions_sha256": "fe255cb3ded917bcdda13440647347b28aaca810858fc31c3255e3e8864accf9",
+  "e3_rule_sha256": "24f06993203c719706e1ecb8050f018c023e197cd3efdb4f449a69fc1eeae2a9",
+  "phase2_source_manifest_sha256": "5c2ef1710e6e0912cb37485e83631ceca8cd1faba437033a3ea69e10bddda72c",
+  "fitted_scopes": {
+    "2023_october": "ef21ae637399b7f383f1ecd85818401ce5180fa877c9d448a4e77db69fca3308",
+    "2024_october": "69b9f1213a8023129fd3284481c642b47f47088235dd22c277352e5ea87a8ddc",
+    "2025_october": "996ca38226071d4f50dc5773e28fd7e3a06dd3d01ade8547eadfb9c944eca97e",
+    "final": "685eccf072d8a4339c5c73c61fd3214a99a00d34a3b4a872d04c61e395847b76"
+  },
+  "files_sha256": {
+    "historical_predictions.csv": "37cca82ef4a40ab65de190790c4071e51873042ec7971137919b4ee7ded3af84",
+    "phase2_predictions.csv": "1a58d10260a72ac113f0a84eee91a87ecd48f0b9ceed793489cc2d1d7d26dbfa",
+    "historical_daily.csv": "9920cbda729dcb7811d5f505f9cda539214e985b120e7b12f2a86d36460928ef",
+    "historical_by_year.csv": "98e347f623444269de657afde9eb538694da47f8dee0f417056ff66e6714a2c5",
+    "historical_summary.csv": "12115a853ac43ac8f3cb6e7acc26c0cc39a66a4801c65359d226a5cf371b1b68",
+    "phase2_daily.csv": "300afc91fa0caf847f46675bce5f8087b19547dc375acdc610e11ff945d5919b",
+    "phase2_summary.csv": "9aaac8f1b4af755a94170dff217114826c9acf610a729146194a2e6066059f96",
+    "phase2_weekly.csv": "b1e17fe810078ca428240a06112c51b0c792047462cbe221611c4c029c610426",
+    "market_daily.csv": "0386783e5cbbb9968c932682647d7499d2c007d492fe10a158c7cc6bb449a02f",
+    "market_metrics.csv": "2a5976369c7b06e6979abccd55d608f84ca0117bdb6210f7098ef89a50cf62f3",
+    "historical_paired.csv": "78f4ddd577885a62df055803347bbf104b1c4c773a1cbf8d373874ee5f0399ee",
+    "phase2_paired.csv": "2bfae32147f54e18ae08f7e8aabdbd1584163837c047cfe873961b87dc4fcfb5",
+    "fit_metrics.csv": "51b252adbfe4f32005b047f7c770a0d2bf97fcb3efbf906d19436a2b2c7cb933"
+  }
+}

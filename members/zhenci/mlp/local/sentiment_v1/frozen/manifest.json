@@ -1,0 +1,53 @@
+{
+  "training_cutoff": "2025-12-31",
+  "training_rows": 145847,
+  "seed": 42,
+  "target_scale": 100.0,
+  "clipping": {
+    "clip_low": -0.0572584653493399,
+    "clip_high": 0.061361653119532476
+  },
+  "fields": {
+    "MLP-baseline": [],
+    "MLP-counts": [
+      "mops_count_1d",
+      "mops_count_3d",
+      "mops_count_5d",
+      "mops_missing_1d",
+      "mops_missing_3d",
+      "mops_missing_5d"
+    ],
+    "MLP-sentiment": [
+      "mops_count_1d",
+      "mops_count_3d",
+      "mops_count_5d",
+      "mops_missing_1d",
+      "mops_missing_3d",
+      "mops_missing_5d",
+      "mops_mean_pos_1d",
+      "mops_mean_pos_3d",
+      "mops_mean_pos_5d",
+      "mops_mean_neg_1d",
+      "mops_mean_neg_3d",
+      "mops_mean_neg_5d",
+      "mops_sentiment_available_1d",
+      "mops_sentiment_available_3d",
+      "mops_sentiment_available_5d"
+    ]
+  },
+  "model_hashes": {
+    "MLP-baseline": {
+      "MLP-baseline.joblib": "5286b097042e466e25fc5f3b8c114668962a69d10f42f57f466abbba3cfe299c",
+      "MLP-baseline_preprocessor.joblib": "57865648e30158d8784c8b98c9d83e1e8db2e5cd2fda49641654d5c47af44023"
+    },
+    "MLP-counts": {
+      "MLP-counts.joblib": "f068fc6c78745c997ac89afc5f5e105520677a306e040503709b481df3294284",
+      "MLP-counts_preprocessor.joblib": "899ef0e8e16e70a2af19a084243f1657319e3882066fe8aac2da7790e6b70675"
+    },
+    "MLP-sentiment": {
+      "MLP-sentiment.joblib": "2ef7d8b4ff57c6689b8b55eb892b6e53d1b898952b7790e4864e44b293bccadd",
+      "MLP-sentiment_preprocessor.joblib": "52210317ca46451a60ea48cdf755a0dd157c5df4770e029fef67644374b939d7"
+    }
+  },
+  "source": "cached MOPS disclosure headline features, exclusive midnight Taipei cutoff"
+}

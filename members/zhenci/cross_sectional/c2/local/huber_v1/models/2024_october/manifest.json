@@ -1,0 +1,16 @@
+{
+  "huber_delta": 0.008499806681026921,
+  "iterations": 21,
+  "training_mae": 0.005523830159191595,
+  "fraction_downweighted": 0.19607843137254902,
+  "max_abs_gradient": 9.401806319152967e-11,
+  "scope": "2024_october",
+  "cutoff": "2024-10-31",
+  "market_rows": 1173,
+  "ridge_training_mae": 0.005577312675704486,
+  "parent_manifest_sha256": "8999bda02b441198e9f980bbccb6e7eb37f7deb3d50a473c413769c6d496ac9e",
+  "model_sha256": "c2c717d871ee5311c0718540e811e338516a305b798f37f89087641cae64eedc",
+  "preprocessor_sha256": "8a43253b414ddda50ac358daa0ce46bcc3ac071d6807862d766fa180b3a3508b",
+  "stock_component": "C1-2 recent Ridge, unchanged",
+  "stock_artifact_sha256": "99849ae63551dda4a7c8224b2e48b04f3878f014d43c0e5ada16c844aa5e70c1"
+}

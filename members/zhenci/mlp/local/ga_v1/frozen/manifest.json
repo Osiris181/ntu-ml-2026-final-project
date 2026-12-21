@@ -1,0 +1,72 @@
+{
+  "cutoff": "2026-10-31",
+  "last_training_date": "2026-10-30",
+  "training_rows": 165646,
+  "seed": 42,
+  "clipping": [
+    -0.06107754126182881,
+    0.0647309836092685
+  ],
+  "target_scale": 100.0,
+  "decision": "predicted_return > 0",
+  "model_files": {
+    "MLP-baseline": {
+      "parameters": {
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "activation": "relu",
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "alpha": 0.001,
+        "batch_size": 512,
+        "max_iter": 20,
+        "early_stopping": false,
+        "shuffle": true
+      },
+      "model_sha256": "b54b0a3cee280d307dc5f28876b09ea35c38e023fc16ad22bf584e2b27930b06",
+      "fit_seconds": 11.587852900003782
+    },
+    "MLP-random": {
+      "parameters": {
+        "hidden_layer_sizes": [
+          64,
+          32,
+          16
+        ],
+        "activation": "relu",
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "alpha": 1e-05,
+        "batch_size": 256,
+        "max_iter": 10,
+        "early_stopping": false,
+        "shuffle": true
+      },
+      "model_sha256": "1f0bc0223b65aa85832deb34ab94ff6f5d2aa521a1d3215bf6ca00878c03ab26",
+      "fit_seconds": 8.113251400005538
+    },
+    "MLP-GA": {
+      "parameters": {
+        "hidden_layer_sizes": [
+          64,
+          32,
+          16
+        ],
+        "activation": "relu",
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "alpha": 1e-05,
+        "batch_size": 256,
+        "max_iter": 10,
+        "early_stopping": false,
+        "shuffle": true
+      },
+      "model_sha256": "1f0bc0223b65aa85832deb34ab94ff6f5d2aa521a1d3215bf6ca00878c03ab26",
+      "fit_seconds": 8.113251400005538
+    }
+  },
+  "preprocessor_sha256": "bb412cbf18e24b11b6293a28303a5836a986ee18c6d5674af5b143946333f4a5",
+  "training_dataset_sha256": "9ec1f02a74da9d00734d2cda475b9895d225101da3bb035a890f5dd157ed0539"
+}

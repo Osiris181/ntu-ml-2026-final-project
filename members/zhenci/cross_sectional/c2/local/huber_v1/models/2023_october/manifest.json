@@ -1,0 +1,16 @@
+{
+  "huber_delta": 0.009105539219391173,
+  "iterations": 27,
+  "training_mae": 0.005762572303280545,
+  "fraction_downweighted": 0.17937701396348013,
+  "max_abs_gradient": 8.897355099316169e-11,
+  "scope": "2023_october",
+  "cutoff": "2023-10-31",
+  "market_rows": 931,
+  "ridge_training_mae": 0.005826212844123529,
+  "parent_manifest_sha256": "320e578aa95b9e3428e95e25a2032eb27f7d5715b2c4ed73694f577bca12eddb",
+  "model_sha256": "05e1236f1192367daf9c9bd022fc92a5d4b81c10efbbe933041b1ab43ef0c492",
+  "preprocessor_sha256": "3bf5a6626129b6575e263ecf964c12f732e5621e390c5935153222a21328553b",
+  "stock_component": "C1-2 recent Ridge, unchanged",
+  "stock_artifact_sha256": "1befe9d5a9510d24d36b32f2dfa59f6415317786d5b9817aaa4cf3ce48474476"
+}

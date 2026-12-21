@@ -1,0 +1,102 @@
+{
+  "search_periods": [
+    "2021",
+    "2022"
+  ],
+  "outer_validation": [
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "search_budget_per_method": 12,
+  "population": 4,
+  "generations": 3,
+  "search_seed": 42,
+  "outer_seeds": [
+    42,
+    64,
+    128,
+    256,
+    512
+  ],
+  "fitness": "0.75 mean annual official score + 0.25 worst annual official score",
+  "genetic_search_space": {
+    "hidden_layer_sizes": [
+      [
+        16
+      ],
+      [
+        32
+      ],
+      [
+        64
+      ],
+      [
+        32,
+        16
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        64,
+        32,
+        16
+      ]
+    ],
+    "alpha": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "learning_rate_init": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "batch_size": [
+      256,
+      512,
+      1024
+    ],
+    "max_iter": [
+      10,
+      20,
+      30
+    ]
+  },
+  "baseline_source": "members/jianxuan/stage6/no_top_half.py and stage4/s4_4_mlp_blend.py",
+  "baseline_params": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "learning_rate_init": 0.001,
+    "alpha": 0.001,
+    "batch_size": 512,
+    "max_iter": 20,
+    "early_stopping": false,
+    "shuffle": true
+  },
+  "target": "plain adjusted intraday return, training 1st/99th percentile clipping, scaled by 100",
+  "phase2": "retrospective diagnostic, corrected October refit, seed 42, 26 dates",
+  "scikit_learn": "1.9.1",
+  "outputs_sha256": {
+    "historical_fold_metrics.csv": "5bca58105d9c73e934a9645a9cb8a786a18ea3c42c205adca7bf72a72b5b2746",
+    "historical_paired.csv": "971b6be0228e263b3dc4773513efba0ea6f2ff63b6159ba244a12dc0207bc7ac",
+    "historical_predictions.csv.gz": "d2e40d84e706839580bea7a1cdf01227f6fc433f56d954f15a40d183b3c02914",
+    "historical_summary.csv": "1ad3f2972473cbbeb91d113ff5c335015a169358449dfa24f1881146a6920f18",
+    "phase2_daily.csv": "b54c5b5fddc499d050d28500dfa7d8b3c83103849a8d5f876965660d1d1bdbd0",
+    "phase2_predictions.csv": "3abcf7bc4c999cf7a09baf80aeef1de9382406ae2ab2317797e1fd8247634a36",
+    "phase2_summary.csv": "91d2267420b321c90b99fd7898811884d5c8e100213aa0b3e809c937b4e7c34e",
+    "phase2_weekly.csv": "bc7b1737c971e4b3a4e090dae497e59752a32660aa5d302b09a7e1f0dd593568",
+    "search_trials.csv": "b5483d5c4270f49f97957ec05eab771478438888cd63a404dc28ceb9f4f2b527",
+    "selected_configs.json": "9d3f09628761e73ece8343ea834018d675c5e9ed06754a8c7bc600b1c08a7e2e",
+    "paired_block_intervals.csv": "df8edb54f91873d4594c7d1d7a8647691c0f8aa5303d90d8bd6b629f95590700"
+  }
+}

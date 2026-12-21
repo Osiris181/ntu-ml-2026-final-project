@@ -1,0 +1,80 @@
+{
+  "method": "fixed original MLP architecture, only append disclosure feature blocks",
+  "arms": {
+    "MLP-baseline": [],
+    "MLP-counts": [
+      "mops_count_1d",
+      "mops_count_3d",
+      "mops_count_5d",
+      "mops_missing_1d",
+      "mops_missing_3d",
+      "mops_missing_5d"
+    ],
+    "MLP-sentiment": [
+      "mops_count_1d",
+      "mops_count_3d",
+      "mops_count_5d",
+      "mops_missing_1d",
+      "mops_missing_3d",
+      "mops_missing_5d",
+      "mops_mean_pos_1d",
+      "mops_mean_pos_3d",
+      "mops_mean_pos_5d",
+      "mops_mean_neg_1d",
+      "mops_mean_neg_3d",
+      "mops_mean_neg_5d",
+      "mops_sentiment_available_1d",
+      "mops_sentiment_available_3d",
+      "mops_sentiment_available_5d"
+    ]
+  },
+  "historical_seeds": [
+    42,
+    64,
+    128,
+    256,
+    512
+  ],
+  "historical_folds": [
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "november_training_cutoff": "2025-12-31",
+  "november_seed": 42,
+  "november_evaluation_dates": [
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+  ],
+  "temporal_limit": "headline checkpoint released 2023-07-12; retrospective historical features and unverified publication versions",
+  "external_feature_hashes": {
+    "N1-MOPS": "0e2601d54266bd1737feb67dbe5055796238de96c8710388b2313230bad166e1",
+    "N2-MOPS-retrospective": "2dfa0cf1ed9da94b7ad98e6e041369c24228e9c34b5aa72dcef21dd45796b004"
+  },
+  "sentiment_manifest_sha256": "086ac9c8c5fdbd94315167ce00acae8422f3f96dfa79923912632cdbc65ae509",
+  "original_mlp_manifest_sha256": "b3e85bb3508cc70be64731fc63e46191e66e2acd2f694b2694303dc763144a20",
+  "november_feature_manifest_sha256": "529ac324a100e17c0fd55d0a7a16e43d854890e900055c39e364fcd97112932f",
+  "output_sha256": {
+    "historical_fold_metrics.csv": "03c3693395edf9f8ab20797993ed7488eec6a5aaa24bf244a795be766d280b89",
+    "historical_predictions.csv.gz": "78de43a20d4ed675b29e592f561495fa65785e688db6d1be701767e5beb8622c",
+    "historical_summary.csv": "9f39cd201b67836a21d5adfa6e71275fe8990e7f3f9883fea57371d5dae351c3",
+    "november_daily.csv": "396a4980c80c3918e9a4be1231f192bb30ba5bca4c79ae496338622983ef3aa7",
+    "november_predictions.csv": "c772de12fcf1728c12760fbe9825a28e98387f2e75700d34f700de3c49eb5826",
+    "november_summary.csv": "59a2ae65d77e30681d073bffacbb6812fb70a10c6f695e15fae48ca77981873d",
+    "paired_intervals.csv": "0411ec44b3a1a61a792b855643fce1d427c280eda1e65c493d08e887a0eddc8a",
+    "sentiment_coverage_scores.csv": "ed2d0bc01110ca980fc683615b1105cb44ccab1caa5a5272fcbfed68aa11cfac",
+    "phase1_predictions.csv": "a01e6fef0af43828bf31efbb8e11df41b680909b7874aa17793013f3054f35f6",
+    "phase1_summary.csv": "dd007c54577b53b4aa105fb8c3e0faa8a0c1e2b7abd789eca9f384eaf59bfc40",
+    "phase1_daily.csv": "03a36b33e66c88938c518d5acd6fc3a8826e3be4f0a17468f4fe9915c10fb44e",
+    "phase1_paired.csv": "edb2fdfa33ef6799e247e3ef083547b729eecd8c9cc9d580f471f37959fb804b"
+  }
+}

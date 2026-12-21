@@ -1,0 +1,13 @@
+scope,arm,mops_sentiment_available_5d,rows,mean_score
+historical,MLP-baseline,0,89005,0.000700513203096169
+historical,MLP-baseline,1,91940,0.0005381670492303289
+historical,MLP-counts,0,89005,0.0006463155201690062
+historical,MLP-counts,1,91940,0.0005909199926910714
+historical,MLP-sentiment,0,89005,0.0007672935897804662
+historical,MLP-sentiment,1,91940,0.0005928505758314148
+november,MLP-baseline,0,228,-0.006372754988929017
+november,MLP-baseline,1,322,-0.00975077370971265
+november,MLP-counts,0,228,-0.004789259725105281
+november,MLP-counts,1,322,-0.00935566612158132
+november,MLP-sentiment,0,228,-0.004023073060013002
+november,MLP-sentiment,1,322,-0.0009494579473629369
