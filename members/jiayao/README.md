@@ -1,7 +1,23 @@
-# 葉家堯
+# 葉家堯：深度學習組
 
-Personal experiment workspace. The primary approach remains unassigned.
+主要方法：深度學習（DTML、TFT、LSTM、PV-CNN、MASTER，以及 DTML 的 5 個訓練／選模變體，共 10 個模型）。
+正式上線模型為 **`dtml_scs`**（DTML ＋ 以競賽分數選 epoch），決策規則為固定比例（每天 25 漲 25 跌）。
 
-Use this directory for your model scripts, configuration notes, and E1/E2 experiment explanations. For E1, load the shared [`F0 dataset`](../../data/processed/README.md), use the common [folds](../../shared/splits.py), fit [baseline preprocessing](../../shared/preprocessing.py) on each training fold, and score complete target predictions with [shared evaluation](../../shared/evaluation.py). Do not recreate the historical lag rules in a member script. See the [team guide](../../context/README.md) for inputs and outputs.
+## 目錄
 
-Run E1 first, select its configuration using the shared five-seed CV score, and prepare a submission-ready Phase 1 baseline file from a refitted E1 artifact when validated inputs cover every official template key. Coordinate any upload under the competition's rules. Then develop E2 and compare it with your E1 on the shared folds; do not tune E2 from submission feedback.
+| 資料夾 | 內容 |
+|---|---|
+| [`models/`](models/README.md) | 十個模型的說明：架構、輸入特徵、損失、訓練設定、參數量與各自的表現 |
+| [`submissions/`](submissions/README.md) | Phase 1 提交檔、12/23 正式預測、12/15..12/24 共 8 天的 Phase 2 回放；每個模型都有固定比例（`_rank`）與不固定比例（`_sign`）兩種，格式與官網範本相同 |
+| [`analysis/`](analysis/README.md) | 整體表現：2025-01..2026-12 共 471 天的長期比較、依期間比較、Phase 2 回放每日分數、12/23 實際得分與其他分析 |
+
+## 重點
+
+- 長期（471 天）最好的是 `dtml_scs` 固定比例，每日平均 +0.00131；不固定比例大多沒有比較好，單日波動約大 1.6 倍。
+- Phase 2 回放 8 天，`dtml_scs` 固定比例平均 +0.00285，8 天中 6 天正分。
+- 12/23 大盤開低走低（50 檔平均 −2.57%），`dtml_scs` 固定比例得 +0.00356，押漲的不固定比例版本都是負分。
+
+## 說明
+
+- 驗證方式是逐月 walk-forward：每月用該月之前的全部資料重新訓練，最後 120 個交易日用來選 epoch，5 個 seed 平均。這與團隊的年度 fold 協定不同；用年度協定重跑 `dtml_scs` 時，2023-01..2026-05 的平均比逐月低約 0.0002。
+- 模型程式碼、訓練紀錄與產生這些檔案的腳本（`analysis/export_submissions.py`、`analysis/dl_summary.py`）在我自己的 fin-pred 專案，沒有放進這個倉庫；文件中提到的 `docs/plan.md`、`m3_dtml/` 等路徑都是指那個專案。
