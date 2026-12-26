@@ -43,6 +43,30 @@ official_score = mean((2 × predicted_y - 1) × r)
 
 The mean covers the required target stock/date predictions. Higher scores are better. Accuracy is a secondary diagnostic; configuration selection uses the official score.
 
+The [report](NTU-ML-Report-Tabular.tex) compares local replays using the mean daily score in decimal form. With 50 stocks each day, the Phase 1 mean over 84 days equals the score across all 4,200 predictions. For Phase 2, the report averages 29 daily scores. The [competition rules](final_project.pdf) count the team's highest-scoring Phase 1 upload and sum the scores of the last valid submission for each Phase 2 competition day.
+
+The report's Official Competition Results subsection uses the team-reported ranks and Phase 1 upload score. The [Stage 8 replay](members/jianxuan/stage8/README.md) reports 0.002373 as the highest single-seed score for the retail Random Forest with daily top-half ranking. The [seed-256 script](members/jianxuan/stage11/zero/nov29.py) records the corresponding local setup. To include the leaderboard screenshots, place `phase1_ranking.png` and `phase_2.png` beside the LaTeX file. Each figure appears when its image is available.
+
+The historical and phase tables compare L1-A, L1-B and L2-B, L3-A and L3-B, A1 and R3, XGBoost E1 and E3, and EN1. The phase table also includes the always-down benchmark. It rounds **mean_score** in the [shared-feature results](results/report_f0_comparison.csv) and **日均分** (daily mean) for A1 and R3 in the [Random Forest results](members/jianxuan/RF_team/RF_team/02_三方法成績.csv) to six decimal places.
+
+The historical table uses equally weighted 2023–2025 validation means from the [shared models](members/zhenci/ridge_regression/l3/outputs/equal_year_scores.csv), [ensemble](members/zhenci/ensemble/en1/local/study/historical_mean_scores.csv) and [shared Random Forest experiments](members/jianxuan/e4/README.md). RF E1, E2 and E4 appear only in the historical table. Their scores average five seeds. A1 and R3 average continuous predictions across seeds before applying their decision rules and use the daily mean over 940 trading days in 2022–2025.
+
+The conclusion recommends A1 based on its positive scores in both local replays and its simpler daily decision rule. The [RF research notes](members/jianxuan/RF_team/RF_team/01_RF研究筆記.md) document the phase replays and the separate R3 ranking test. The [retail feature comparison](members/jianxuan/stage8/README.md) held daily top-half ranking fixed.
+
+The report's deep learning paragraph uses the [E12 LSTM experiment](members/zhenci/lstm/e12/E12_report.md) for the three validation folds, loss curves and paired comparison with XGBoost E3. The Transformer attempt is described in Group Contribution.
+
+Keep [egbib.bib](egbib.bib) beside the LaTeX report for BibTeX. It includes the algorithm papers, scikit-learn and the two FinMind datasets. For an existing Overleaf project, merge the entries by citation key.
+
+Both results tables display scores to six decimal places. The phase table uses the same precision for accuracy and F1, both expressed as proportions. Divide the shared comparison CSV's accuracy percentage by 100. The RF file gives accuracy as a proportion. To recover the mean return on stock-days predicted up, subtract the always-down score from the model score and divide by twice the fraction of up predictions. Use the unrounded values from the CSV.
+
+For up-class F1, pool all 4,200 stock-days in Phase 1 and all 1,450 in Phase 2 separately. Recover the number of actual rises from the always-down error rate. Multiply the predicted-up rate and accuracy by the phase's stock-day count to obtain predicted rises and correct predictions, rounding to whole counts. For RF, multiply the mean daily number of predicted rises by 84 or 29 trading days. F1 equals one minus the number of incorrect predictions divided by the sum of actual and predicted rises.
+
+The report's extended Random Forest table lists A1's 25 additional numerical inputs, R3's five ranking features and G1's stock and market inputs. The [RF research notes](members/jianxuan/RF_team/RF_team/01_RF研究筆記.md) give the formulas in Section 6. The [feature builder](members/jianxuan/RF_team/RF_team/03_重現/features.py) computes the inputs and the [replay code](members/jianxuan/RF_team/RF_team/03_重現/rebuild.py) selects the columns for each model.
+
+To reproduce the ranking comparison, use the phase arrays in [RF_scores.npz](members/jianxuan/RF_team/RF_team/03_重現/RF_scores.npz). A1 predicts up above 0.0005. R3 selects the same number of stocks each day by descending ranking score, breaking ties by ascending stock ID. Compare the mean adjusted intraday returns on stock-days selected only by R3 with those selected only by A1. Count daily wins using the unrounded daily scores. The [XGBoost threshold comparison](members/zhenci/xgboost/diagnostics/e1_e3_gap_report.md) records the 254 changed predictions in Phase 1.
+
+The report's Other Approaches subsection draws on the [retrospective disclosure experiment](members/zhenci/external_information/midnight/n2_mops/outputs/N2_MOPS_RETROSPECTIVE_REPORT.md), [classifier audit](members/zhenci/external_information/midnight/n2_mops/outputs/NLP_MODEL_AND_TEMPORAL_AUDIT.md), and [news coverage assessment](members/zhenci/external_information/market_news/outputs/N3_N4_EXPERIMENT_REPORT.md). The classifier was [bardsai/finance-sentiment-zh-base](https://huggingface.co/bardsai/finance-sentiment-zh-base). The [XGBoost E18 results](members/zhenci/xgboost/e18/E18_report.md) and [Stage 10 LightGBM comparison](members/jianxuan/stage10/README.md) use their own matched historical controls.
+
 ## Data and information cutoff
 
 The supplied data contains 100 stock CSV files with 161,746 stock/date observations from 2020-01-02 through 2026-08-31, a global-market CSV, and `data/info.json`. The metadata identifies all 100 supplied stocks (`Top100@Y`) and the 50 targets (`Top50@Y`). The shared loader validates the source schemas, dates, binary labels, and unique stock/date keys.

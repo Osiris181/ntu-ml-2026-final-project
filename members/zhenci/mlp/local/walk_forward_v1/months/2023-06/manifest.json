@@ -1,0 +1,23 @@
+{
+  "month": "2023-06",
+  "fit_start": "2020-03-02",
+  "fit_end": "2022-11-23",
+  "validation_start": "2022-11-24",
+  "validation_end": "2023-05-31",
+  "validation_days": 120,
+  "fit_rows": 67367,
+  "validation_rows": 6000,
+  "evaluation_rows": 1000,
+  "ridge_fit_rows": 79367,
+  "ridge_fit_end": "2023-05-31",
+  "clip": {
+    "clip_low": -0.06207129846474105,
+    "clip_high": 0.062202866320731444
+  },
+  "seconds": 21.937834100000146,
+  "output_sha256": {
+    "predictions.csv.gz": "d25e448237719fa357afcf72a026d40cf711fd318a8f2bb81b985efe8ae75d6a",
+    "metrics.csv": "0779092627e6eebff79976afa810f36270fb87a8aa003bff40ee7445cb470986",
+    "epoch_trace.csv": "5366adfaaaa7ff32ca764019578171a3c41820a4bbe5fd462682877077b6e07d"
+  }
+}

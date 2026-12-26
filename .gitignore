@@ -25,3 +25,8 @@ data_new/
 CLAUDE.md
 .agents/
 Financial_Prediction_with_SDAI_Motivation.pdf
+REPORT_FOCUS.md
+RF_Team/
+REPORT_HANDOVER.md
+*.tex
+*.bib

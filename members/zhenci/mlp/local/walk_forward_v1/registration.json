@@ -1,0 +1,116 @@
+{
+  "protocol_sha256": "ea0322593a951b2149a01b81884e630888a6f73cb300f4f580e6524403a8627a",
+  "training_start": "2020-03-01",
+  "months": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12"
+  ],
+  "validation_trading_days": 120,
+  "max_epochs": 20,
+  "patience": 5,
+  "seeds": [
+    42,
+    64,
+    128,
+    256,
+    512
+  ],
+  "mlp_params": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "learning_rate_init": 0.001,
+    "alpha": 0.001,
+    "batch_size": 512,
+    "max_iter": 20,
+    "early_stopping": false,
+    "shuffle": true
+  },
+  "arms": {
+    "MLP-baseline": [],
+    "MLP-counts": [
+      "mops_count_1d",
+      "mops_count_3d",
+      "mops_count_5d",
+      "mops_missing_1d",
+      "mops_missing_3d",
+      "mops_missing_5d"
+    ]
+  },
+  "ridge": {
+    "params": {
+      "alpha": 1.0,
+      "fit_intercept": true,
+      "solver": "auto"
+    },
+    "half_life_years": 0.25,
+    "delta_multiplier": 0.05
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "block_sizes": [
+      5,
+      20,
+      60
+    ],
+    "seed": 42
+  },
+  "minimum_gain": 0.0003,
+  "family": [
+    "MLP-counts vs MLP-baseline",
+    "MLP-counts vs W4-4-B-monthly"
+  ],
+  "f0_sha256": "baf60ccab4d772ef23bb46fece2cbb56c98fc5168edc985967f1c45799f21101",
+  "counts_sha256": "0e2601d54266bd1737feb67dbe5055796238de96c8710388b2313230bad166e1",
+  "metadata_sha256": "3d95ced2e3fd7e6dc7815a4fb927b8bfe66e89f2390e3c23811d712e0a37fe79",
+  "scikit_learn": "1.9.1"
+}
